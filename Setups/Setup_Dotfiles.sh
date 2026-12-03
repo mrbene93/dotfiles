@@ -32,6 +32,7 @@ symlinks=(                      # Symlinks to create
     ".zshrc"
     ".config/alacritty/alacritty.toml"
     ".config/btop/btop.conf"
+    ".config/fastfetch/config.jsonc"
     ".config/fuzzel"
     ".config/herbstluftwm"
     ".config/hypr"

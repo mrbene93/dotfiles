@@ -28,6 +28,7 @@ alias borg='borg --iec'
 alias clamavscan='docker exec --interactive=true ClamAV clamdscan --verbose --stdout --wait --allmatch --multiscan'
 alias ..="cd .."
 alias df="df -h"
+alias dt="date +%Y%m%dT%H%M%S"
 alias fgrep="fgrep --color=auto"
 alias grep="grep --color=auto"
 alias htop="htop -d 10"
@@ -38,7 +39,6 @@ alias ncdu="ncdu --threads 0 --show-itemcount --group-directories-first --color 
 alias occ="docker exec -u www-data Nextcloud_App /usr/local/bin/php -f /var/www/html/occ"
 alias pgrep="pgrep -l"
 alias salias="alias | grep"
-alias sudo="sudo -E"
 alias tmux="tmux -f $OHOME/.config/tmux/tmux.conf"
 alias tools-m4btool='docker compose -f /opt/Docker/Compose/Tools-M4BTool/compose.yml run --quiet --rm --workdir="$(pwd)" Tools_M4BTool'
 alias tools-media='docker compose -f /opt/Docker/Compose/Tools-Media/compose.yml run --quiet --rm --workdir="$(pwd)" Tools_Media'
